@@ -15,4 +15,26 @@ With Disaster, users are able to:
 * Start a game
 * Select a card in response to a disaster
 
-![wireframe](https://github.com/aahmed019/Disaster/blob/main/wireframe.png)
+![wireframe](https://github.com/aahmed019/disaster/blob/main/wireframe.png)
+
+## MVPs/Timeline
+
+### 1. General Layout (1-2 days)
+
+* Users will be able to select a response card.
+* Users can lose or win against the disaster.
+* Users can lose a point or cause the disaster to lose a point. 
+
+### 2. Game setup (1 day)
+
+* A disaster is randomly selected.
+* Responses to disaster is then presented.
+
+### 3. Effects (1 day)
+
+* When a user selects the correct response, a screen effect occurs
+* When a user selects the incorrect response, a screen effect occurs
+
+### 4. Reset game (1 day)
+
+* A user will be able to reset the game when they either win or lose.
